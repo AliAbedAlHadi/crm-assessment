@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+.env.*
+!backend/.env.example
+!frontend/.env.example
+
+# Node
+node_modules/
+dist/
+
+# IDE
+.vscode/
+.DS_Store
+
+# Docker
+postgres_data/
+
+# Django
+media/
+staticfiles/

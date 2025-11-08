@@ -1,0 +1,29 @@
+/***** Minimal theme tweaks for Django admin *****/
+/* Header */
+#header { background: #0f172a; border-bottom: 1px solid #0b1223; }
+#header a:link, #header a:visited { color: #fff; }
+#branding h1, #branding h1 a { color: #fff; font-weight: 600; letter-spacing: .2px; }
+
+/* Global */
+body, input, select, textarea { font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji"; }
+.module h2, .module caption, .inline-group h2 { background: #f1f5f9; color: #0f172a; }
+.breadcrumbs { background: #e2e8f0; }
+
+/* Buttons */
+.button, input[type=submit], input[type=button] { background: #2563eb; border-color: #1d4ed8; color: #fff; }
+.button:hover, input[type=submit]:hover, input[type=button]:hover { background: #1d4ed8; }
+.deletelink { background: #dc2626; border-color: #b91c1c; }
+
+/* Forms */
+fieldset.module.aligned label { color: #0f172a; }
+.selector-chosen h2, fieldset.collapsed h2 { background: #e2e8f0; }
+
+/* Tables */
+#changelist table thead th { background: #f1f5f9; color: #0f172a; }
+#changelist .paginator { background: #e2e8f0; }
+
+/* Login */
+#content-main .submit-row input { background: #2563eb; border-color: #1d4ed8; }
+
+/* Hide admin header navigation/user tools */
+#user-tools { display: none !important; }
